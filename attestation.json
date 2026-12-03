@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.typenova",
   "repo": "NDesumeur/neodex-plugin-typenova",
-  "version": "1.1.0",
-  "sha256": "37a68fa9d379ab718f9d8711eb6dac224556620ba4e7d9d78d62ffac0d1316bd",
-  "approvedAt": "2026-11-25T17:16:46.845Z",
+  "version": "1.1.1",
+  "sha256": "e03cee7463cfdacf6cf8f3fcdd06e6830131577dea893954a5d29fda9298723e",
+  "approvedAt": "2026-12-03T13:21:56.164Z",
   "neobase": ">=4.0.0",
-  "signature": "VGbUSl5jmKyIxmxyp92UyDwe8oWVdTKZsG+icYzpZAxd/X5uAhwUPGVLwF2brknPu1+SdPrTf/xIN8i2VpS7Aw=="
+  "signature": "qYxlGzQbuTH9A9+FttDK6zfoU+UPhi9niDrzGYmAK5N7b4cazWZf97HeKIQC3eXLKxYCEAJ79iMgEGTqsKKgDQ=="
 }
